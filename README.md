@@ -14,3 +14,5 @@ g++ -std=c++17 -Wall -Wextra src/main.cpp -o spesa_app -lsqlite3
 ./spesa_app
 
 ```
+
+**video demo:** https://drive.google.com/file/d/16Afv8Gi1hnWSI-NodH_aodFXpgBGFSzt/view?usp=sharing
